@@ -1,0 +1,1 @@
+This show how to create static app in Azure using Github Actions
